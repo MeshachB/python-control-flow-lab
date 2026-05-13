@@ -1,3 +1,6 @@
+
+# Exercise 1
+
 def check_letter():
     letter = input("Enter a letter: ")
 
@@ -6,4 +9,47 @@ def check_letter():
     elif letter.lower() in "aeiou":
         print(f"The letter {letter} is a vowel.")
     else:
-        print(f"The letter {letter} is a consonant.")
+        print(f"The letter {letter} is a consonant.") 
+
+
+
+
+ # Exercise 2
+
+        def check_voting_eligibility():
+    try:
+        age = int(input("Please enter your age: "))
+        voting_age = 18
+
+        if age < 0:
+            print("Invalid age. Age cannot be negative.")
+        elif age >= voting_age:
+            print("You are eligible to vote.")
+        else:
+            print("You are not old enough to vote yet.")
+
+    except ValueError:
+        print("Invalid input. Please enter a number.") 
+
+
+
+        # Exercise 3
+def calculate_dog_years():
+    try:
+        dog_age = int(input("Input a dog's age: "))
+
+        if dog_age < 0:
+            print("Invalid age. Age cannot be negative.")
+        elif dog_age <= 2:
+            dog_years = dog_age * 10
+            print(f"The dog's age in dog years is {dog_years}.")
+        else:
+            dog_years = 20 + (dog_age - 2) * 7
+            print(f"The dog's age in dog years is {dog_years}.")
+
+    except ValueError:
+        print("Invalid input. Please enter a number.") 
+
+
+
+        
